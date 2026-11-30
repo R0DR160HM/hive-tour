@@ -56,7 +56,7 @@ ENV PATH="/usr/local/go/bin:${PATH}"
 #
 # `docker build --build-arg HIVEC_VERSION=v9.9.9 .` builds with another one,
 # and running `hive container` from that compiler writes it in here.
-ARG HIVEC_VERSION=v0.5.0
+ARG HIVEC_VERSION=v0.5.3
 RUN curl -fsSL \
       "https://github.com/R0DR160HM/hive-lang/releases/download/${HIVEC_VERSION}/hivec-linux-${TARGETARCH}" \
       -o /usr/local/bin/hivec \
@@ -87,7 +87,7 @@ RUN rm -rf /usr/local/go/test /usr/local/go/api /usr/local/go/doc
 # Stage 2 — runtime
 ##############################################################################
 # What the program ships in: the binary, and what the playground builds with —
-# Go, and the compiler under the name its own messages use, `hive`. main.hive
+# Go, and the compiler under the name its own messages use, `hive`. src/site.hive
 # serves Go's js/wasm loader out of this Go, so the loader a browser is sent
 # always matches the toolchain that compiled the program it loads.
 #
