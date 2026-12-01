@@ -47,7 +47,7 @@ type Rule {
 
 // Where the rules come from, linked from under every diagram.
 func specUrl(): Str {
-	return "https://github.com/R0DR160HM/hive-lang/blob/master/spec/02-grammar.md"
+	return "https://github.com/hive-land/hive/blob/master/spec/02-grammar.md"
 }
 
 // The five shapes, short, because a rule written with them should read as

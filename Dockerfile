@@ -58,7 +58,7 @@ ENV PATH="/usr/local/go/bin:${PATH}"
 # and running `hive container` from that compiler writes it in here.
 ARG HIVEC_VERSION=v0.5.3
 RUN curl -fsSL \
-      "https://github.com/R0DR160HM/hive-lang/releases/download/${HIVEC_VERSION}/hivec-linux-${TARGETARCH}" \
+      "https://github.com/hive-land/hive/releases/download/${HIVEC_VERSION}/hivec-linux-${TARGETARCH}" \
       -o /usr/local/bin/hivec \
  && chmod +x /usr/local/bin/hivec
 

@@ -1168,11 +1168,11 @@ func actionsView(lang: Str): ui.View {
 // version number and never goes stale as new releases ship, and the
 // repository itself, for whoever wants the source rather than a binary.
 func releaseUrl(): Str {
-	return "https://github.com/R0DR160HM/hive-lang/releases/latest"
+	return "https://github.com/hive-land/hive/releases/latest"
 }
 
 func repoUrl(): Str {
-	return "https://github.com/R0DR160HM/hive-lang"
+	return "https://github.com/hive-land/hive"
 }
 
 // On a slide the way to the compiler is a plain link like the one beside it:

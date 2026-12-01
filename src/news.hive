@@ -43,7 +43,7 @@ type Listed {
 }
 
 func repo(): Str {
-	return "R0DR160HM/hive-lang"
+	return "hive-land/hive"
 }
 
 // What the build runs.

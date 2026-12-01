@@ -60,7 +60,7 @@ test "a changelog loses its title and its headings go a level deeper" {
 }
 
 test "a changelog's own links go into the repository as it was at that release" {
-	assert news.notesLink("LSP.md", "v0.5.0") == "https://github.com/R0DR160HM/hive-lang/blob/v0.5.0/LSP.md"
+	assert news.notesLink("LSP.md", "v0.5.0") == "https://github.com/hive-land/hive/blob/v0.5.0/LSP.md"
 	assert news.notesLink("https://example.com", "v0.5.0") == "https://example.com"
 	assert news.notesLink("#breaking", "v0.5.0") == "#breaking"
 }
@@ -72,7 +72,7 @@ test "the news page sets every release, its changelog, its table and its thanks"
 	assert indexOf(page.body, "id=\"v0-5-0\"") is Result.Ok(_)
 	assert indexOf(page.body, "<h3>Language</h3>") is Result.Ok(_)
 	assert indexOf(page.body, "<table>") is Result.Ok(_)
-	assert indexOf(page.body, "https://github.com/R0DR160HM/hive-lang/blob/v0.5.0/LSP.md") is Result.Ok(_)
+	assert indexOf(page.body, "https://github.com/hive-land/hive/blob/v0.5.0/LSP.md") is Result.Ok(_)
 	assert indexOf(page.body, "<h3>Thanks</h3>") is Result.Ok(_)
 	assert indexOf(page.body, "<a href=\"https://github.com/Nukeer\">Nukeer</a>") is Result.Ok(_)
 	assert indexOf(page.body, "This release predates the changelog.") is Result.Ok(_)

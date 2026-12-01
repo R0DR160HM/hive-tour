@@ -28,7 +28,7 @@ It does two jobs on two surfaces, and keeps a record of the language on a third:
 Success means:
 
 - **Tour completion**: readers go deep into the slides rather than stopping at slide 1.
-- **Repository interest**: stars, issues and contributors on `R0DR160HM/hive-lang`.
+- **Repository interest**: stars, issues and contributors on `hive-land/hive`.
 - **Credibility**: Hive reads as a serious, trustworthy language rather than a hobby project.
 
 Compiler downloads were not named as a success measure, although the download link stays.
@@ -72,7 +72,7 @@ Hive is a compiled, garbage-collected language with **no runtime exceptions**. I
 - **Name:** Hive. The site is "The Hive Tour" / "O Tour do Hive".
 - **Mark:** an amber bee on a honeycomb (`assets/hive-logo.svg`, also drawn in `src/logo.hive`). Brand amber `#e29b19` is also the `theme-color`. Alt text: "The Hive logo: a bee on a honeycomb".
 - **Voice:** plain, exact, unhyped. Claims are stated as what a project gets ("No crashes in production") and backed by a sentence saying how. Limitations are stated as plainly as strengths. The "Think twice if" section exists because a page that lists only strengths gets discounted.
-- **Author:** R0DR160HM. Repository: https://github.com/R0DR160HM/hive-lang. Downloads go through GitHub's `/releases/latest` redirect.
+- **Author:** R0DR160HM. Repository: https://github.com/hive-land/hive. Downloads go through GitHub's `/releases/latest` redirect.
 
 ## Evidence on Hand
 
